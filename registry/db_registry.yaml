@@ -1,0 +1,28 @@
+version: "2025-09-18"
+taxon_embedding: true
+
+databases:
+  # Marine-focused rRNA panels
+  marine_18S: "C:/Users/user/OneDrive/Desktop/sih/colab_downloaded_dbs/marine_18S_fungal_sequences_db"
+  marine_28S: "C:/Users/user/OneDrive/Desktop/sih/colab_downloaded_dbs/marine_28S_fungal_sequences_db"
+
+  # Universal rRNA references
+  SSU:        "C:/Users/user/OneDrive/Desktop/sih/colab_downloaded_dbs/SSU_eukaryote_rRNA_ref_db"
+  LSU:        "C:/Users/user/OneDrive/Desktop/sih/colab_downloaded_dbs/LSU_eukaryote_rRNA_ref_db"
+
+  # ITS reference
+  ITS:        "C:/Users/user/OneDrive/Desktop/sih/colab_downloaded_dbs/ITS_eukaryote_rRNA_db"
+
+  # Fungal-specific 18S/28S references
+  fungal_18S: "C:/Users/user/OneDrive/Desktop/sih/colab_downloaded_dbs/18S_fungal_sequences_ref_db"
+  fungal_28S: "C:/Users/user/OneDrive/Desktop/sih/colab_downloaded_dbs/28S_fungal_sequences_ref_db"
+
+meta:
+  marine_18S: { source: "curated marine panel", build_date: "2025-09-18", taxid_map: true }
+  marine_28S: { source: "curated marine panel", build_date: "2025-09-18", taxid_map: true }
+  SSU:        { source: "NCBI/SILVA blend",     build_date: "2025-09-18", taxid_map: true }
+  LSU:        { source: "NCBI/SILVA blend",     build_date: "2025-09-18", taxid_map: true }
+  ITS:        { source: "PR2/NCBI",             build_date: "2025-09-18", taxid_map: true }
+  fungal_18S: { source: "fungal 18S ref",       build_date: "2025-09-18", taxid_map: true }
+  fungal_28S: { source: "fungal 28S ref",       build_date: "2025-09-18", taxid_map: true }
+

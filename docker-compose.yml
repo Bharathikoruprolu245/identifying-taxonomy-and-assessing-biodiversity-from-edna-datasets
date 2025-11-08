@@ -1,0 +1,27 @@
+version: "3.8"
+services:
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: edna-api
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./runs:/app/runs
+      - ./dbs:/dbs
+
+  ui:
+    build:
+      context: ./ui
+      dockerfile: Dockerfile
+    container_name: edna-ui
+    environment:
+      - API=http://api:8000
+      - RUNSDIR=/app/runs
+    ports:
+      - "8501:8501"
+    depends_on:
+      - api
+    volumes:
+      - ./runs:/app/runs

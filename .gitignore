@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.env
+*.env
+runs/
+dbs/
+sample.fasta
+.vscode/
+.idea/
+.DS_Store
+*.sqlite3
+*.db
+*.log
+
